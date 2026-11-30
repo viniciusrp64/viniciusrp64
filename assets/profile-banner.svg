@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vinicius Ribeiro — Software development, automation and systems integration">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1427"/><stop offset=".58" stop-color="#122943"/><stop offset="1" stop-color="#083b49"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8bb4d1" stroke-opacity=".10"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".19"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+<ellipse cx="980" cy="145" rx="250" ry="205" fill="url(#glow)"/>
+<g fill="none" stroke="#67e8f9" stroke-opacity=".32" stroke-width="1.5">
+<path d="M795 0V44H852L893 85H960M1200 71H1107L1065 113H1016M1200 225H1109L1072 188H1016M795 300V256H848L891 213H961"/>
+<circle cx="893" cy="85" r="4"/><circle cx="1065" cy="113" r="4"/><circle cx="1072" cy="188" r="4"/><circle cx="891" cy="213" r="4"/>
+</g>
+<g transform="translate(884 64)">
+<rect width="237" height="170" rx="15" fill="#091727" stroke="#42637d"/>
+<path d="M0 34H237" stroke="#42637d"/>
+<circle cx="19" cy="17" r="4" fill="#fb7185"/><circle cx="33" cy="17" r="4" fill="#fbbf24"/><circle cx="47" cy="17" r="4" fill="#34d399"/>
+<text x="222" y="21" text-anchor="end" font-family="monospace" font-size="10" fill="#94a3b8">~/workspace</text>
+<g font-family="monospace" font-size="13" fill="#d5e6f5">
+<text x="17" y="57"><tspan fill="#67e8f9">$</tspan> build --release</text>
+<text x="17" y="82" fill="#86efac">[OK] build</text><text x="17" y="106" fill="#86efac">[OK] tests</text>
+<text x="17" y="130"><tspan fill="#67e8f9">$</tspan> ship --iterate</text>
+</g>
+<rect x="18" y="141" width="9" height="13" rx="1" fill="#67e8f9"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.2s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="62" y="54" width="40" height="4" rx="2" fill="url(#accent)"/>
+<text x="62" y="86" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="3" fill="#67e8f9">HELLO, WORLD.</text>
+<text x="60" y="146" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="55" fill="#f1f5f9">Vinicius Ribeiro</text>
+<text x="63" y="180" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#cbd5e1">Software developer  /  Systems integration  /  Automation</text>
+<g font-family="monospace" font-size="15" fill="#a5f3fc">
+<text x="63" y="226">01  /  Design. Build. Automate.<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.28;.34;.95;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="63" y="226" opacity="0">02  /  Explore. Test. Improve.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.32;.37;.61;.66;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="63" y="226" opacity="0">03  /  Learn. Share. Iterate.<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.65;.70;.94;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<rect x="63" y="251" width="753" height="2" rx="1" fill="#42637d"/><rect x="63" y="251" width="245" height="2" rx="1" fill="url(#accent)"/>
+</svg>
